@@ -1,0 +1,50 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/ThirdPerson/Lvl_LandScape.umap",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Materials/LandScapesMat1.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Textures/T_Ground_Grass_D.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Textures/T_Ground_Gravel_D.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Textures/T_ground_Moss_D.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Textures/T_Rock_Basalt_D.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Textures/T_Rock_Marble_Polished_D.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Resources/Basalt_LayerInfo.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Resources/Grass_LayerInfo.uasset",
+				"C:/Users/laboratorio/Downloads/ExemploArbusto/Content/LandScapes/Resources/Snow_LayerInfo.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/H8/63Y7UWAPB2K28ZQOI5186A.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/YO/HFGWM7ULOFZ1YL2UHMIP9U.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/BM/KM2SUX60MQOMUHUCN9NQTU.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/89/2D3CRCYXIABZG0BCB3JLQA.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/PM/2YG5ONWMXXUPIGPIXOIDH9.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/NZ/IRIR5TQAQUB4JU8K5F4BM2.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/3N/IWPPZIDTONPJ1IHCFL5IMI.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/87/7LKF4EDAHFI6YCOCWXO368.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/38/5ZQIWDD0V7Q9YJIIG9FKWF.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/K5/9WMSDHA51M4X4SARZ8L54H.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/8I/8DIP5DSMF1C05T9HALFXI9.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/IR/RU4F88FWDG0IFEVB5343JS.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/FG/7GPCASTPEJ43TWDFV0QVNR.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/WY/V6Y7P6TT0TPB1TDR5GIEYQ.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/MN/FV0DAGBW64JPU6KNOU2JD7.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/3P/E5PERDESN9V8SVC2AIPG8K.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/8/TU/HHMY82LN8W7XF5VXP6XQY8.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/QJ/IGH4TSR2NNAV6NF60SA0RY.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/OP/DIJ2LFQXPI8RR9RQUSLXQF.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/KC/Y83VXAILSI7QDXBCGBYF57.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/OR/CJ5U80I1D4ZRG8P40WIAJY.uasset",
+				"C:/Users/laboratorio/Documents/ExemploArbusto/Content/ThirdPerson/Lvl_ThirdPerson.umap",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/StarterContent/Props/Arbusto_Blueprint.uasset",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/CS/BJHEJOQF80P0OOQQNOVDG3.uasset",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/T7/CIY7B97VKD4SGY5RYS2M8M.uasset",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/DQ/5ULMLO8SGCAMK11I1L7MAO.uasset",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/StarterContent/Props/Arbusto2_Blueprint.uasset",
+				"C:/Users/laboratorio/Documents/Unreal Projects/ExemploArbusto/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/EZ/KBJ4E1TJ9TBKUYIC3MBCK6.uasset"
+			]
+		}
+	]
+}
